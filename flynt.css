@@ -1,5 +1,5 @@
 /* Generated from flynt.css.tmpl by strike. Do not edit by hand. */
-/* Flynt 2.0 for Tailwind CSS v4 and shadcn/ui - Warm tones. Zero visual noise. */
+/* Flynt for Tailwind CSS v4 and shadcn/ui - Warm tones. Zero visual noise. */
 /* https://github.com/flynt-theme/flynt-tailwind */
 
 @custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
@@ -236,7 +236,7 @@
 :root {
   color-scheme: light;
 
-  /* Flynt 2.0 base */
+  /* Flynt base */
   --flynt-bg: #FAF6E9;
   --flynt-bg-2: #EFEAD9;
   --flynt-bg-3: #E2DCCB;
@@ -248,7 +248,7 @@
   --flynt-tx-4: #7F705F;
   --flynt-tx-5: #948877;
 
-  /* Flynt 2.0 accents (shade 600) */
+  /* Flynt accents (shade 600) */
   --flynt-ember: #A7281B;
   --flynt-clay: #9D4C14;
   --flynt-amber: #8B5F05;
@@ -292,7 +292,7 @@
 [data-theme="dark"] {
   color-scheme: dark;
 
-  /* Flynt 2.0 base */
+  /* Flynt base */
   --flynt-bg: #100E0C;
   --flynt-bg-2: #1C1916;
   --flynt-bg-3: #26231F;
@@ -304,7 +304,7 @@
   --flynt-tx-4: #887768;
   --flynt-tx-5: #6C6155;
 
-  /* Flynt 2.0 accents (shade 400) */
+  /* Flynt accents (shade 400) */
   --flynt-ember: #DB5A49;
   --flynt-clay: #D57F4D;
   --flynt-amber: #D59C3A;
