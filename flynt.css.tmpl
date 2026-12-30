@@ -1,0 +1,347 @@
+---
+output: flynt.css
+---
+/* Generated from flynt.css.tmpl by strike. Do not edit by hand. */
+/* Flynt 2.0 for Tailwind CSS v4 and shadcn/ui - Warm tones. Zero visual noise. */
+/* https://github.com/flynt-theme/flynt-tailwind */
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  /* Warm base scales */
+  --color-flynt-dark-bg: {{ .dark.bg }};
+  --color-flynt-dark-bg-2: {{ .dark.bg2 }};
+  --color-flynt-dark-bg-3: {{ .dark.bg3 }};
+  --color-flynt-dark-bg-4: {{ .dark.bg4 }};
+  --color-flynt-dark-bg-5: {{ .dark.bg5 }};
+  --color-flynt-dark-tx: {{ .dark.tx }};
+  --color-flynt-dark-tx-2: {{ .dark.tx2 }};
+  --color-flynt-dark-tx-3: {{ .dark.tx3 }};
+  --color-flynt-dark-tx-4: {{ .dark.tx4 }};
+  --color-flynt-dark-tx-5: {{ .dark.tx5 }};
+
+  --color-flynt-light-bg: {{ .light.bg }};
+  --color-flynt-light-bg-2: {{ .light.bg2 }};
+  --color-flynt-light-bg-3: {{ .light.bg3 }};
+  --color-flynt-light-bg-4: {{ .light.bg4 }};
+  --color-flynt-light-bg-5: {{ .light.bg5 }};
+  --color-flynt-light-tx: {{ .light.tx }};
+  --color-flynt-light-tx-2: {{ .light.tx2 }};
+  --color-flynt-light-tx-3: {{ .light.tx3 }};
+  --color-flynt-light-tx-4: {{ .light.tx4 }};
+  --color-flynt-light-tx-5: {{ .light.tx5 }};
+
+  /* Ember */
+  --color-ember-50: {{ shade .dark.shades "ember" "50" }};
+  --color-ember-100: {{ shade .dark.shades "ember" "100" }};
+  --color-ember-150: {{ shade .dark.shades "ember" "150" }};
+  --color-ember-200: {{ shade .dark.shades "ember" "200" }};
+  --color-ember-300: {{ shade .dark.shades "ember" "300" }};
+  --color-ember-400: {{ shade .dark.shades "ember" "400" }};
+  --color-ember-500: {{ shade .dark.shades "ember" "500" }};
+  --color-ember-600: {{ shade .dark.shades "ember" "600" }};
+  --color-ember-700: {{ shade .dark.shades "ember" "700" }};
+  --color-ember-800: {{ shade .dark.shades "ember" "800" }};
+  --color-ember-850: {{ shade .dark.shades "ember" "850" }};
+  --color-ember-900: {{ shade .dark.shades "ember" "900" }};
+  --color-ember-950: {{ shade .dark.shades "ember" "950" }};
+
+  /* Clay */
+  --color-clay-50: {{ shade .dark.shades "clay" "50" }};
+  --color-clay-100: {{ shade .dark.shades "clay" "100" }};
+  --color-clay-150: {{ shade .dark.shades "clay" "150" }};
+  --color-clay-200: {{ shade .dark.shades "clay" "200" }};
+  --color-clay-300: {{ shade .dark.shades "clay" "300" }};
+  --color-clay-400: {{ shade .dark.shades "clay" "400" }};
+  --color-clay-500: {{ shade .dark.shades "clay" "500" }};
+  --color-clay-600: {{ shade .dark.shades "clay" "600" }};
+  --color-clay-700: {{ shade .dark.shades "clay" "700" }};
+  --color-clay-800: {{ shade .dark.shades "clay" "800" }};
+  --color-clay-850: {{ shade .dark.shades "clay" "850" }};
+  --color-clay-900: {{ shade .dark.shades "clay" "900" }};
+  --color-clay-950: {{ shade .dark.shades "clay" "950" }};
+
+  /* Amber */
+  --color-amber-50: {{ shade .dark.shades "amber" "50" }};
+  --color-amber-100: {{ shade .dark.shades "amber" "100" }};
+  --color-amber-150: {{ shade .dark.shades "amber" "150" }};
+  --color-amber-200: {{ shade .dark.shades "amber" "200" }};
+  --color-amber-300: {{ shade .dark.shades "amber" "300" }};
+  --color-amber-400: {{ shade .dark.shades "amber" "400" }};
+  --color-amber-500: {{ shade .dark.shades "amber" "500" }};
+  --color-amber-600: {{ shade .dark.shades "amber" "600" }};
+  --color-amber-700: {{ shade .dark.shades "amber" "700" }};
+  --color-amber-800: {{ shade .dark.shades "amber" "800" }};
+  --color-amber-850: {{ shade .dark.shades "amber" "850" }};
+  --color-amber-900: {{ shade .dark.shades "amber" "900" }};
+  --color-amber-950: {{ shade .dark.shades "amber" "950" }};
+
+  /* Moss */
+  --color-moss-50: {{ shade .dark.shades "moss" "50" }};
+  --color-moss-100: {{ shade .dark.shades "moss" "100" }};
+  --color-moss-150: {{ shade .dark.shades "moss" "150" }};
+  --color-moss-200: {{ shade .dark.shades "moss" "200" }};
+  --color-moss-300: {{ shade .dark.shades "moss" "300" }};
+  --color-moss-400: {{ shade .dark.shades "moss" "400" }};
+  --color-moss-500: {{ shade .dark.shades "moss" "500" }};
+  --color-moss-600: {{ shade .dark.shades "moss" "600" }};
+  --color-moss-700: {{ shade .dark.shades "moss" "700" }};
+  --color-moss-800: {{ shade .dark.shades "moss" "800" }};
+  --color-moss-850: {{ shade .dark.shades "moss" "850" }};
+  --color-moss-900: {{ shade .dark.shades "moss" "900" }};
+  --color-moss-950: {{ shade .dark.shades "moss" "950" }};
+
+  /* Fern */
+  --color-fern-50: {{ shade .dark.shades "fern" "50" }};
+  --color-fern-100: {{ shade .dark.shades "fern" "100" }};
+  --color-fern-150: {{ shade .dark.shades "fern" "150" }};
+  --color-fern-200: {{ shade .dark.shades "fern" "200" }};
+  --color-fern-300: {{ shade .dark.shades "fern" "300" }};
+  --color-fern-400: {{ shade .dark.shades "fern" "400" }};
+  --color-fern-500: {{ shade .dark.shades "fern" "500" }};
+  --color-fern-600: {{ shade .dark.shades "fern" "600" }};
+  --color-fern-700: {{ shade .dark.shades "fern" "700" }};
+  --color-fern-800: {{ shade .dark.shades "fern" "800" }};
+  --color-fern-850: {{ shade .dark.shades "fern" "850" }};
+  --color-fern-900: {{ shade .dark.shades "fern" "900" }};
+  --color-fern-950: {{ shade .dark.shades "fern" "950" }};
+
+  /* Teal */
+  --color-teal-50: {{ shade .dark.shades "teal" "50" }};
+  --color-teal-100: {{ shade .dark.shades "teal" "100" }};
+  --color-teal-150: {{ shade .dark.shades "teal" "150" }};
+  --color-teal-200: {{ shade .dark.shades "teal" "200" }};
+  --color-teal-300: {{ shade .dark.shades "teal" "300" }};
+  --color-teal-400: {{ shade .dark.shades "teal" "400" }};
+  --color-teal-500: {{ shade .dark.shades "teal" "500" }};
+  --color-teal-600: {{ shade .dark.shades "teal" "600" }};
+  --color-teal-700: {{ shade .dark.shades "teal" "700" }};
+  --color-teal-800: {{ shade .dark.shades "teal" "800" }};
+  --color-teal-850: {{ shade .dark.shades "teal" "850" }};
+  --color-teal-900: {{ shade .dark.shades "teal" "900" }};
+  --color-teal-950: {{ shade .dark.shades "teal" "950" }};
+
+  /* Delft */
+  --color-delft-50: {{ shade .dark.shades "delft" "50" }};
+  --color-delft-100: {{ shade .dark.shades "delft" "100" }};
+  --color-delft-150: {{ shade .dark.shades "delft" "150" }};
+  --color-delft-200: {{ shade .dark.shades "delft" "200" }};
+  --color-delft-300: {{ shade .dark.shades "delft" "300" }};
+  --color-delft-400: {{ shade .dark.shades "delft" "400" }};
+  --color-delft-500: {{ shade .dark.shades "delft" "500" }};
+  --color-delft-600: {{ shade .dark.shades "delft" "600" }};
+  --color-delft-700: {{ shade .dark.shades "delft" "700" }};
+  --color-delft-800: {{ shade .dark.shades "delft" "800" }};
+  --color-delft-850: {{ shade .dark.shades "delft" "850" }};
+  --color-delft-900: {{ shade .dark.shades "delft" "900" }};
+  --color-delft-950: {{ shade .dark.shades "delft" "950" }};
+
+  /* Iris */
+  --color-iris-50: {{ shade .dark.shades "iris" "50" }};
+  --color-iris-100: {{ shade .dark.shades "iris" "100" }};
+  --color-iris-150: {{ shade .dark.shades "iris" "150" }};
+  --color-iris-200: {{ shade .dark.shades "iris" "200" }};
+  --color-iris-300: {{ shade .dark.shades "iris" "300" }};
+  --color-iris-400: {{ shade .dark.shades "iris" "400" }};
+  --color-iris-500: {{ shade .dark.shades "iris" "500" }};
+  --color-iris-600: {{ shade .dark.shades "iris" "600" }};
+  --color-iris-700: {{ shade .dark.shades "iris" "700" }};
+  --color-iris-800: {{ shade .dark.shades "iris" "800" }};
+  --color-iris-850: {{ shade .dark.shades "iris" "850" }};
+  --color-iris-900: {{ shade .dark.shades "iris" "900" }};
+  --color-iris-950: {{ shade .dark.shades "iris" "950" }};
+
+  /* Plum */
+  --color-plum-50: {{ shade .dark.shades "plum" "50" }};
+  --color-plum-100: {{ shade .dark.shades "plum" "100" }};
+  --color-plum-150: {{ shade .dark.shades "plum" "150" }};
+  --color-plum-200: {{ shade .dark.shades "plum" "200" }};
+  --color-plum-300: {{ shade .dark.shades "plum" "300" }};
+  --color-plum-400: {{ shade .dark.shades "plum" "400" }};
+  --color-plum-500: {{ shade .dark.shades "plum" "500" }};
+  --color-plum-600: {{ shade .dark.shades "plum" "600" }};
+  --color-plum-700: {{ shade .dark.shades "plum" "700" }};
+  --color-plum-800: {{ shade .dark.shades "plum" "800" }};
+  --color-plum-850: {{ shade .dark.shades "plum" "850" }};
+  --color-plum-900: {{ shade .dark.shades "plum" "900" }};
+  --color-plum-950: {{ shade .dark.shades "plum" "950" }};
+
+  /* Rose */
+  --color-rose-50: {{ shade .dark.shades "rose" "50" }};
+  --color-rose-100: {{ shade .dark.shades "rose" "100" }};
+  --color-rose-150: {{ shade .dark.shades "rose" "150" }};
+  --color-rose-200: {{ shade .dark.shades "rose" "200" }};
+  --color-rose-300: {{ shade .dark.shades "rose" "300" }};
+  --color-rose-400: {{ shade .dark.shades "rose" "400" }};
+  --color-rose-500: {{ shade .dark.shades "rose" "500" }};
+  --color-rose-600: {{ shade .dark.shades "rose" "600" }};
+  --color-rose-700: {{ shade .dark.shades "rose" "700" }};
+  --color-rose-800: {{ shade .dark.shades "rose" "800" }};
+  --color-rose-850: {{ shade .dark.shades "rose" "850" }};
+  --color-rose-900: {{ shade .dark.shades "rose" "900" }};
+  --color-rose-950: {{ shade .dark.shades "rose" "950" }};
+}
+
+/* Adaptive utilities resolved at runtime against :root and .dark / [data-theme="dark"] */
+@theme inline {
+  /* Flynt adaptive base scale */
+  --color-flynt-bg: var(--flynt-bg);
+  --color-flynt-bg-2: var(--flynt-bg-2);
+  --color-flynt-bg-3: var(--flynt-bg-3);
+  --color-flynt-bg-4: var(--flynt-bg-4);
+  --color-flynt-bg-5: var(--flynt-bg-5);
+  --color-flynt-tx: var(--flynt-tx);
+  --color-flynt-tx-2: var(--flynt-tx-2);
+  --color-flynt-tx-3: var(--flynt-tx-3);
+  --color-flynt-tx-4: var(--flynt-tx-4);
+  --color-flynt-tx-5: var(--flynt-tx-5);
+
+  /* Flynt adaptive accents */
+  --color-flynt-ember: var(--flynt-ember);
+  --color-flynt-clay: var(--flynt-clay);
+  --color-flynt-amber: var(--flynt-amber);
+  --color-flynt-moss: var(--flynt-moss);
+  --color-flynt-fern: var(--flynt-fern);
+  --color-flynt-teal: var(--flynt-teal);
+  --color-flynt-delft: var(--flynt-delft);
+  --color-flynt-iris: var(--flynt-iris);
+  --color-flynt-plum: var(--flynt-plum);
+  --color-flynt-rose: var(--flynt-rose);
+
+  /* shadcn/ui semantic tokens */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+/* Light */
+:root {
+  color-scheme: light;
+
+  /* Flynt 2.0 base */
+  --flynt-bg: {{ .light.bg }};
+  --flynt-bg-2: {{ .light.bg2 }};
+  --flynt-bg-3: {{ .light.bg3 }};
+  --flynt-bg-4: {{ .light.bg4 }};
+  --flynt-bg-5: {{ .light.bg5 }};
+  --flynt-tx: {{ .light.tx }};
+  --flynt-tx-2: {{ .light.tx2 }};
+  --flynt-tx-3: {{ .light.tx3 }};
+  --flynt-tx-4: {{ .light.tx4 }};
+  --flynt-tx-5: {{ .light.tx5 }};
+
+  /* Flynt 2.0 accents (shade 600) */
+  --flynt-ember: {{ .light.ember }};
+  --flynt-clay: {{ .light.clay }};
+  --flynt-amber: {{ .light.amber }};
+  --flynt-moss: {{ .light.moss }};
+  --flynt-fern: {{ .light.fern }};
+  --flynt-teal: {{ .light.teal }};
+  --flynt-delft: {{ .light.delft }};
+  --flynt-iris: {{ .light.iris }};
+  --flynt-plum: {{ .light.plum }};
+  --flynt-rose: {{ .light.rose }};
+
+  /* shadcn/ui */
+  --background: {{ .light.bg }};
+  --foreground: {{ .light.tx }};
+  --card: {{ .light.bg2 }};
+  --card-foreground: {{ .light.tx }};
+  --popover: {{ .light.bg2 }};
+  --popover-foreground: {{ .light.tx }};
+  --primary: {{ .light.amber }};
+  --primary-foreground: {{ .light.bg }};
+  --secondary: {{ .light.bg3 }};
+  --secondary-foreground: {{ .light.tx2 }};
+  --muted: {{ .light.bg2 }};
+  --muted-foreground: {{ .light.tx3 }};
+  --accent: {{ .light.bg3 }};
+  --accent-foreground: {{ .light.tx }};
+  --destructive: {{ .light.ember }};
+  --destructive-foreground: {{ .light.bg }};
+  --border: {{ .light.bg4 }};
+  --input: {{ .light.bg4 }};
+  --ring: {{ .light.amber }};
+  --chart-1: {{ .light.amber }};
+  --chart-2: {{ .light.teal }};
+  --chart-3: {{ .light.delft }};
+  --chart-4: {{ .light.moss }};
+  --chart-5: {{ .light.rose }};
+}
+
+/* Dark */
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Flynt 2.0 base */
+  --flynt-bg: {{ .dark.bg }};
+  --flynt-bg-2: {{ .dark.bg2 }};
+  --flynt-bg-3: {{ .dark.bg3 }};
+  --flynt-bg-4: {{ .dark.bg4 }};
+  --flynt-bg-5: {{ .dark.bg5 }};
+  --flynt-tx: {{ .dark.tx }};
+  --flynt-tx-2: {{ .dark.tx2 }};
+  --flynt-tx-3: {{ .dark.tx3 }};
+  --flynt-tx-4: {{ .dark.tx4 }};
+  --flynt-tx-5: {{ .dark.tx5 }};
+
+  /* Flynt 2.0 accents (shade 400) */
+  --flynt-ember: {{ .dark.ember }};
+  --flynt-clay: {{ .dark.clay }};
+  --flynt-amber: {{ .dark.amber }};
+  --flynt-moss: {{ .dark.moss }};
+  --flynt-fern: {{ .dark.fern }};
+  --flynt-teal: {{ .dark.teal }};
+  --flynt-delft: {{ .dark.delft }};
+  --flynt-iris: {{ .dark.iris }};
+  --flynt-plum: {{ .dark.plum }};
+  --flynt-rose: {{ .dark.rose }};
+
+  /* shadcn/ui */
+  --background: {{ .dark.bg }};
+  --foreground: {{ .dark.tx }};
+  --card: {{ .dark.bg2 }};
+  --card-foreground: {{ .dark.tx }};
+  --popover: {{ .dark.bg2 }};
+  --popover-foreground: {{ .dark.tx }};
+  --primary: {{ .dark.amber }};
+  --primary-foreground: {{ .dark.bg }};
+  --secondary: {{ .dark.bg3 }};
+  --secondary-foreground: {{ .dark.tx2 }};
+  --muted: {{ .dark.bg2 }};
+  --muted-foreground: {{ .dark.tx3 }};
+  --accent: {{ .dark.bg3 }};
+  --accent-foreground: {{ .dark.tx }};
+  --destructive: {{ .dark.ember }};
+  --destructive-foreground: {{ .dark.bg }};
+  --border: {{ .dark.bg4 }};
+  --input: {{ .dark.bg4 }};
+  --ring: {{ .dark.amber }};
+  --chart-1: {{ .dark.amber }};
+  --chart-2: {{ .dark.teal }};
+  --chart-3: {{ .dark.delft }};
+  --chart-4: {{ .dark.moss }};
+  --chart-5: {{ .dark.rose }};
+}

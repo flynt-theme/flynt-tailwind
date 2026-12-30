@@ -1,0 +1,344 @@
+/* Generated from flynt.css.tmpl by strike. Do not edit by hand. */
+/* Flynt 2.0 for Tailwind CSS v4 and shadcn/ui - Warm tones. Zero visual noise. */
+/* https://github.com/flynt-theme/flynt-tailwind */
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  /* Warm base scales */
+  --color-flynt-dark-bg: #100E0C;
+  --color-flynt-dark-bg-2: #1C1916;
+  --color-flynt-dark-bg-3: #26231F;
+  --color-flynt-dark-bg-4: #322F2B;
+  --color-flynt-dark-bg-5: #403C38;
+  --color-flynt-dark-tx: #F5EDD8;
+  --color-flynt-dark-tx-2: #D8CEBC;
+  --color-flynt-dark-tx-3: #A89A88;
+  --color-flynt-dark-tx-4: #887768;
+  --color-flynt-dark-tx-5: #6C6155;
+
+  --color-flynt-light-bg: #FAF6E9;
+  --color-flynt-light-bg-2: #EFEAD9;
+  --color-flynt-light-bg-3: #E2DCCB;
+  --color-flynt-light-bg-4: #D2CCBC;
+  --color-flynt-light-bg-5: #BEB7A7;
+  --color-flynt-light-tx: #1A1512;
+  --color-flynt-light-tx-2: #3D3228;
+  --color-flynt-light-tx-3: #6A5C4C;
+  --color-flynt-light-tx-4: #7F705F;
+  --color-flynt-light-tx-5: #948877;
+
+  /* Ember */
+  --color-ember-50: #FFE9E5;
+  --color-ember-100: #FECEC6;
+  --color-ember-150: #FEB3A6;
+  --color-ember-200: #F99889;
+  --color-ember-300: #ED7A69;
+  --color-ember-400: #DB5A49;
+  --color-ember-500: #C14233;
+  --color-ember-600: #A7281B;
+  --color-ember-700: #86160B;
+  --color-ember-800: #690903;
+  --color-ember-850: #550401;
+  --color-ember-900: #440401;
+  --color-ember-950: #310201;
+
+  /* Clay */
+  --color-clay-50: #FFEADF;
+  --color-clay-100: #FBD6C2;
+  --color-clay-150: #F6C2A7;
+  --color-clay-200: #F0AF8B;
+  --color-clay-300: #E5986C;
+  --color-clay-400: #D57F4D;
+  --color-clay-500: #B96632;
+  --color-clay-600: #9D4C14;
+  --color-clay-700: #7D3800;
+  --color-clay-800: #5F2902;
+  --color-clay-850: #4B1F01;
+  --color-clay-900: #3B1700;
+  --color-clay-950: #280D00;
+
+  /* Amber */
+  --color-amber-50: #FAEDDA;
+  --color-amber-100: #F6DEBC;
+  --color-amber-150: #F1D0A0;
+  --color-amber-200: #ECC283;
+  --color-amber-300: #E3B060;
+  --color-amber-400: #D59C3A;
+  --color-amber-500: #AE7D28;
+  --color-amber-600: #8B5F05;
+  --color-amber-700: #6C4903;
+  --color-amber-800: #523702;
+  --color-amber-850: #402901;
+  --color-amber-900: #311F01;
+  --color-amber-950: #201300;
+
+  /* Moss */
+  --color-moss-50: #EEF1DE;
+  --color-moss-100: #DFE4C3;
+  --color-moss-150: #D1D7A9;
+  --color-moss-200: #C2CA8E;
+  --color-moss-300: #B1BA70;
+  --color-moss-400: #9EA651;
+  --color-moss-500: #808736;
+  --color-moss-600: #636912;
+  --color-moss-700: #4C5203;
+  --color-moss-800: #393D02;
+  --color-moss-850: #2C3001;
+  --color-moss-900: #222501;
+  --color-moss-950: #161800;
+
+  /* Fern */
+  --color-fern-50: #E4F3E7;
+  --color-fern-100: #CCE7D2;
+  --color-fern-150: #B5DABD;
+  --color-fern-200: #9DCEA9;
+  --color-fern-300: #83BE92;
+  --color-fern-400: #66AA79;
+  --color-fern-500: #498D5E;
+  --color-fern-600: #2C7043;
+  --color-fern-700: #1B5831;
+  --color-fern-800: #0F4323;
+  --color-fern-850: #083519;
+  --color-fern-900: #062913;
+  --color-fern-950: #031C0B;
+
+  /* Teal */
+  --color-teal-50: #E1F3F0;
+  --color-teal-100: #C6E6E1;
+  --color-teal-150: #ACD8D2;
+  --color-teal-200: #91CBC3;
+  --color-teal-300: #71BBB2;
+  --color-teal-400: #50A69D;
+  --color-teal-500: #2F8980;
+  --color-teal-600: #056C65;
+  --color-teal-700: #00544E;
+  --color-teal-800: #01403B;
+  --color-teal-850: #01322E;
+  --color-teal-900: #002824;
+  --color-teal-950: #011B18;
+
+  /* Delft */
+  --color-delft-50: #E3F1FA;
+  --color-delft-100: #C9E1F2;
+  --color-delft-150: #AFD2E9;
+  --color-delft-200: #96C2E0;
+  --color-delft-300: #79B0D4;
+  --color-delft-400: #5B9AC2;
+  --color-delft-500: #407FA5;
+  --color-delft-600: #236489;
+  --color-delft-700: #134E6E;
+  --color-delft-800: #083B55;
+  --color-delft-850: #042E44;
+  --color-delft-900: #032437;
+  --color-delft-950: #021826;
+
+  /* Iris */
+  --color-iris-50: #EDEDFD;
+  --color-iris-100: #DADAF8;
+  --color-iris-150: #C9C8F1;
+  --color-iris-200: #B7B6EA;
+  --color-iris-300: #A3A0DF;
+  --color-iris-400: #8D89CE;
+  --color-iris-500: #726DB2;
+  --color-iris-600: #595396;
+  --color-iris-700: #453F78;
+  --color-iris-800: #342E5E;
+  --color-iris-850: #28244C;
+  --color-iris-900: #1F1C3D;
+  --color-iris-950: #15122B;
+
+  /* Plum */
+  --color-plum-50: #F9E9F5;
+  --color-plum-100: #F0D2E9;
+  --color-plum-150: #E5BCDC;
+  --color-plum-200: #DAA7CF;
+  --color-plum-300: #CC8EBF;
+  --color-plum-400: #B874AB;
+  --color-plum-500: #9C5990;
+  --color-plum-600: #803F75;
+  --color-plum-700: #662D5D;
+  --color-plum-800: #4F2048;
+  --color-plum-850: #3F1839;
+  --color-plum-900: #33122E;
+  --color-plum-950: #240B20;
+
+  /* Rose */
+  --color-rose-50: #FEE8EC;
+  --color-rose-100: #FCCED8;
+  --color-rose-150: #F4B6C4;
+  --color-rose-200: #EC9EB1;
+  --color-rose-300: #E0839B;
+  --color-rose-400: #CD6783;
+  --color-rose-500: #B34D6B;
+  --color-rose-600: #983555;
+  --color-rose-700: #7A2441;
+  --color-rose-800: #5F1730;
+  --color-rose-850: #4D1025;
+  --color-rose-900: #3D0C1D;
+  --color-rose-950: #2B0713;
+}
+
+/* Adaptive utilities resolved at runtime against :root and .dark / [data-theme="dark"] */
+@theme inline {
+  /* Flynt adaptive base scale */
+  --color-flynt-bg: var(--flynt-bg);
+  --color-flynt-bg-2: var(--flynt-bg-2);
+  --color-flynt-bg-3: var(--flynt-bg-3);
+  --color-flynt-bg-4: var(--flynt-bg-4);
+  --color-flynt-bg-5: var(--flynt-bg-5);
+  --color-flynt-tx: var(--flynt-tx);
+  --color-flynt-tx-2: var(--flynt-tx-2);
+  --color-flynt-tx-3: var(--flynt-tx-3);
+  --color-flynt-tx-4: var(--flynt-tx-4);
+  --color-flynt-tx-5: var(--flynt-tx-5);
+
+  /* Flynt adaptive accents */
+  --color-flynt-ember: var(--flynt-ember);
+  --color-flynt-clay: var(--flynt-clay);
+  --color-flynt-amber: var(--flynt-amber);
+  --color-flynt-moss: var(--flynt-moss);
+  --color-flynt-fern: var(--flynt-fern);
+  --color-flynt-teal: var(--flynt-teal);
+  --color-flynt-delft: var(--flynt-delft);
+  --color-flynt-iris: var(--flynt-iris);
+  --color-flynt-plum: var(--flynt-plum);
+  --color-flynt-rose: var(--flynt-rose);
+
+  /* shadcn/ui semantic tokens */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+/* Light */
+:root {
+  color-scheme: light;
+
+  /* Flynt 2.0 base */
+  --flynt-bg: #FAF6E9;
+  --flynt-bg-2: #EFEAD9;
+  --flynt-bg-3: #E2DCCB;
+  --flynt-bg-4: #D2CCBC;
+  --flynt-bg-5: #BEB7A7;
+  --flynt-tx: #1A1512;
+  --flynt-tx-2: #3D3228;
+  --flynt-tx-3: #6A5C4C;
+  --flynt-tx-4: #7F705F;
+  --flynt-tx-5: #948877;
+
+  /* Flynt 2.0 accents (shade 600) */
+  --flynt-ember: #A7281B;
+  --flynt-clay: #9D4C14;
+  --flynt-amber: #8B5F05;
+  --flynt-moss: #636912;
+  --flynt-fern: #2C7043;
+  --flynt-teal: #056C65;
+  --flynt-delft: #236489;
+  --flynt-iris: #595396;
+  --flynt-plum: #803F75;
+  --flynt-rose: #983555;
+
+  /* shadcn/ui */
+  --background: #FAF6E9;
+  --foreground: #1A1512;
+  --card: #EFEAD9;
+  --card-foreground: #1A1512;
+  --popover: #EFEAD9;
+  --popover-foreground: #1A1512;
+  --primary: #8B5F05;
+  --primary-foreground: #FAF6E9;
+  --secondary: #E2DCCB;
+  --secondary-foreground: #3D3228;
+  --muted: #EFEAD9;
+  --muted-foreground: #6A5C4C;
+  --accent: #E2DCCB;
+  --accent-foreground: #1A1512;
+  --destructive: #A7281B;
+  --destructive-foreground: #FAF6E9;
+  --border: #D2CCBC;
+  --input: #D2CCBC;
+  --ring: #8B5F05;
+  --chart-1: #8B5F05;
+  --chart-2: #056C65;
+  --chart-3: #236489;
+  --chart-4: #636912;
+  --chart-5: #983555;
+}
+
+/* Dark */
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Flynt 2.0 base */
+  --flynt-bg: #100E0C;
+  --flynt-bg-2: #1C1916;
+  --flynt-bg-3: #26231F;
+  --flynt-bg-4: #322F2B;
+  --flynt-bg-5: #403C38;
+  --flynt-tx: #F5EDD8;
+  --flynt-tx-2: #D8CEBC;
+  --flynt-tx-3: #A89A88;
+  --flynt-tx-4: #887768;
+  --flynt-tx-5: #6C6155;
+
+  /* Flynt 2.0 accents (shade 400) */
+  --flynt-ember: #DB5A49;
+  --flynt-clay: #D57F4D;
+  --flynt-amber: #D59C3A;
+  --flynt-moss: #9EA651;
+  --flynt-fern: #66AA79;
+  --flynt-teal: #50A69D;
+  --flynt-delft: #5B9AC2;
+  --flynt-iris: #8D89CE;
+  --flynt-plum: #B874AB;
+  --flynt-rose: #CD6783;
+
+  /* shadcn/ui */
+  --background: #100E0C;
+  --foreground: #F5EDD8;
+  --card: #1C1916;
+  --card-foreground: #F5EDD8;
+  --popover: #1C1916;
+  --popover-foreground: #F5EDD8;
+  --primary: #D59C3A;
+  --primary-foreground: #100E0C;
+  --secondary: #26231F;
+  --secondary-foreground: #D8CEBC;
+  --muted: #1C1916;
+  --muted-foreground: #A89A88;
+  --accent: #26231F;
+  --accent-foreground: #F5EDD8;
+  --destructive: #DB5A49;
+  --destructive-foreground: #100E0C;
+  --border: #322F2B;
+  --input: #322F2B;
+  --ring: #D59C3A;
+  --chart-1: #D59C3A;
+  --chart-2: #50A69D;
+  --chart-3: #5B9AC2;
+  --chart-4: #9EA651;
+  --chart-5: #CD6783;
+}
