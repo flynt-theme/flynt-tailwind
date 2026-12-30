@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Tailwind CSS v4](https://tailwindcss.com) and [shadcn/ui](https://ui.shadcn.com).
 
+
+![Flynt dark and light](assets/screenshot.png)
 ## Usage
 
 Copy `flynt.css` into your project and import it after Tailwind in your main stylesheet:
